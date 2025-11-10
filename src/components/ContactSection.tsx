@@ -40,7 +40,7 @@ const ContactSection = () => {
     const whatsappMessage = encodeURIComponent(
       `Hi Ahmed! My name is ${formData.name}.\n\nEmail: ${formData.email}\n\nMessage: ${formData.message}`
     );
-    window.open(`https://wa.me/923446086595?text=${whatsappMessage}`, "_blank");
+    window.open(`https://wa.me/923446086595?text=${whatsappMessage}`, "_blank", "noopener,noreferrer");
     
     toast({
       title: "Opening WhatsApp",
@@ -114,7 +114,7 @@ const ContactSection = () => {
                   </div>
                   <Button
                     type="submit"
-                    className="w-full bg-primary text-primary-foreground hover:bg-primary/90 glow-primary"
+                    className="w-full bg-primary text-primary-foreground hover:bg-primary/90 glow-primary transition-all duration-300 hover:scale-105 hover:shadow-[0_0_20px_rgba(0,198,198,0.5)]"
                   >
                     <MessageCircle className="mr-2" size={18} />
                     Send via WhatsApp
@@ -160,8 +160,8 @@ const ContactSection = () => {
                   Need immediate assistance? Chat with me directly on WhatsApp!
                 </p>
                 <Button
-                  onClick={() => window.open("https://wa.me/923446086595", "_blank")}
-                  className="w-full bg-primary text-primary-foreground hover:bg-primary/90 glow-primary"
+                  onClick={() => window.open("https://wa.me/923446086595", "_blank", "noopener,noreferrer")}
+                  className="w-full bg-primary text-primary-foreground hover:bg-primary/90 glow-primary transition-all duration-300 hover:scale-105 hover:shadow-[0_0_20px_rgba(0,198,198,0.5)]"
                   size="lg"
                 >
                   <MessageCircle className="mr-2" size={20} />

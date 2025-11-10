@@ -77,16 +77,16 @@ const PortfolioSection = () => {
                 </div>
                 <div className="flex gap-3">
                   <Button
-                    onClick={() => window.open(project.githubLink, "_blank")}
+                    onClick={() => window.open(project.githubLink, "_blank", "noopener,noreferrer")}
                     variant="outline"
-                    className="flex-1 border-primary text-primary hover:bg-primary/10"
+                    className="flex-1 border-primary text-primary hover:bg-primary/10 transition-all duration-300 hover:scale-105"
                   >
                     <Github className="mr-2" size={18} />
                     GitHub
                   </Button>
                   <Button
-                    onClick={() => window.open(project.liveLink, "_blank")}
-                    className="flex-1 bg-primary text-primary-foreground hover:bg-primary/90"
+                    onClick={() => window.open(project.liveLink, "_blank", "noopener,noreferrer")}
+                    className="flex-1 bg-primary text-primary-foreground hover:bg-primary/90 transition-all duration-300 hover:scale-105 hover:shadow-[0_0_20px_rgba(0,198,198,0.5)]"
                   >
                     <ExternalLink className="mr-2" size={18} />
                     View Project
@@ -99,10 +99,10 @@ const PortfolioSection = () => {
 
         <div className="text-center">
           <Button
-            onClick={() => window.open("https://github.com/ahmedsheikh", "_blank")}
+            onClick={() => window.open("https://github.com/ahmedsheikh", "_blank", "noopener,noreferrer")}
             size="lg"
             variant="outline"
-            className="border-primary text-primary hover:bg-primary/10"
+            className="border-primary text-primary hover:bg-primary/10 transition-all duration-300 hover:scale-105"
           >
             <Github className="mr-2" size={20} />
             View All Projects on GitHub

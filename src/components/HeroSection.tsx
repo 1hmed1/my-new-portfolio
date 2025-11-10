@@ -30,7 +30,7 @@ const HeroSection = () => {
                   document.querySelector("#contact")?.scrollIntoView({ behavior: "smooth" })
                 }
                 size="lg"
-                className="bg-primary text-primary-foreground hover:bg-primary/90 glow-primary text-lg px-8 py-6"
+                className="bg-primary text-primary-foreground hover:bg-primary/90 glow-primary text-lg px-8 py-6 transition-all duration-300 hover:scale-105 hover:shadow-[0_0_20px_rgba(0,198,198,0.5)]"
               >
                 Get Started
               </Button>
@@ -40,7 +40,7 @@ const HeroSection = () => {
                 }
                 size="lg"
                 variant="outline"
-                className="border-primary text-primary hover:bg-primary/10 text-lg px-8 py-6"
+                className="border-primary text-primary hover:bg-primary/10 text-lg px-8 py-6 transition-all duration-300 hover:scale-105"
               >
                 View Portfolio
               </Button>

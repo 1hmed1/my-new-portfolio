@@ -103,7 +103,7 @@ const ChatBot = () => {
           break;
 
         case "Open WhatsApp Chat":
-          window.open("https://wa.me/923446086595?text=Hi Ahmed! I visited your portfolio and would like to discuss a project.", "_blank");
+          window.open("https://wa.me/923446086595?text=Hi Ahmed! I visited your portfolio and would like to discuss a project.", "_blank", "noopener,noreferrer");
           addBotMessage(
             "Opening WhatsApp... Looking forward to chatting with you! 😊",
             ["Back to main menu"]

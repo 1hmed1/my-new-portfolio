@@ -36,7 +36,7 @@ const services = [
 const ServicesSection = () => {
   const handleWhatsAppClick = (service: string) => {
     const message = encodeURIComponent(`Hi Ahmed! I'm interested in ${service}. Can we discuss?`);
-    window.open(`https://wa.me/923446086595?text=${message}`, "_blank");
+    window.open(`https://wa.me/923446086595?text=${message}`, "_blank", "noopener,noreferrer");
   };
 
   return (
@@ -77,7 +77,7 @@ const ServicesSection = () => {
                 </ul>
                 <Button
                   onClick={() => handleWhatsAppClick(service.title)}
-                  className="w-full bg-primary text-primary-foreground hover:bg-primary/90"
+                  className="w-full bg-primary text-primary-foreground hover:bg-primary/90 transition-all duration-300 hover:scale-105 hover:shadow-[0_0_20px_rgba(0,198,198,0.5)]"
                 >
                   Discuss on WhatsApp
                 </Button>
