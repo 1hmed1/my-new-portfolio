@@ -23,7 +23,7 @@ const contactInfo = [
     icon: Linkedin,
     label: "LinkedIn",
     value: "Ahmed Sheikh",
-    link: "https://www.linkedin.com/in/ahmed-sheikh",
+    link: "https://www.linkedin.com/in/ahmed-sheikh-0882392ba",
   },
 ];
 

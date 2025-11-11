@@ -18,7 +18,7 @@ const Footer = () => {
               <Github size={24} />
             </a>
             <a
-              href="https://www.linkedin.com/in/ahmed-sheikh"
+              href="https://www.linkedin.com/in/ahmed-sheikh-0882392ba"
               target="_blank"
               rel="noopener noreferrer"
               className="p-2 text-muted-foreground hover:text-primary transition-colors duration-300"
