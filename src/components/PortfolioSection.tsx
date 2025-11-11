@@ -12,7 +12,7 @@ const projects = [
     image: ecommerceImage,
     technologies: ["React", "TypeScript", "Tailwind CSS", "Stripe", "Node.js"],
     liveLink: "#",
-    githubLink: "https://github.com/ahmedsheikh",
+    githubLink: "https://github.com/1hmed",
   },
   {
     title: "AI Chatbot System",
@@ -21,7 +21,7 @@ const projects = [
     image: chatbotImage,
     technologies: ["Python", "OpenAI", "React", "WebSockets", "PostgreSQL"],
     liveLink: "#",
-    githubLink: "https://github.com/ahmedsheikh",
+    githubLink: "https://github.com/1hmed",
   },
 ];
 
@@ -99,7 +99,7 @@ const PortfolioSection = () => {
 
         <div className="text-center">
           <Button
-            onClick={() => window.open("https://github.com/ahmedsheikh", "_blank", "noopener,noreferrer")}
+            onClick={() => window.open("https://github.com/1hmed", "_blank", "noopener,noreferrer")}
             size="lg"
             variant="outline"
             className="border-primary text-primary hover:bg-primary/10 transition-all duration-300 hover:scale-105"

@@ -97,7 +97,7 @@ const ChatBot = () => {
 
         case "Learn more about Ahmed":
           addBotMessage(
-            "I'm Ahmed Sheikh, a passionate Web Developer and AI Agent specialist with 5+ years of experience. I help businesses succeed online through modern web solutions, e-commerce platforms, and intelligent automation systems.\n\nI've completed 150+ projects for 100+ happy clients with a 98% success rate! 🚀",
+            "I'm Ahmed Sheikh, a passionate Web Developer and AI Agent specialist with 1+ year of experience. I help businesses succeed online through modern web solutions, e-commerce platforms, and intelligent automation systems.\n\nI've completed 30+ projects for 20+ happy clients with a 98% success rate! 🚀",
             ["Tell me about your services", "Contact you"]
           );
           break;

@@ -2,9 +2,9 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Award, Users, Briefcase, Target } from "lucide-react";
 
 const stats = [
-  { icon: Briefcase, label: "Years Experience", value: "5+" },
-  { icon: Users, label: "Happy Clients", value: "100+" },
-  { icon: Award, label: "Projects Completed", value: "150+" },
+  { icon: Briefcase, label: "Years Experience", value: "1+" },
+  { icon: Users, label: "Happy Clients", value: "20+" },
+  { icon: Award, label: "Projects Completed", value: "30+" },
   { icon: Target, label: "Success Rate", value: "98%" },
 ];
 
@@ -25,7 +25,7 @@ const AboutSection = () => {
           <div className="mb-12 animate-slide-up">
             <p className="text-lg text-foreground/80 leading-relaxed mb-6">
               Hey there! I'm Ahmed Sheikh, a passionate Web Developer and AI Agent specialist based in Pakistan. 
-              With over 5 years of experience in the digital space, I've helped hundreds of businesses transform 
+              With 1 year of experience in the digital space, I've helped businesses transform 
               their online presence and achieve their goals.
             </p>
             <p className="text-lg text-foreground/80 leading-relaxed mb-6">
